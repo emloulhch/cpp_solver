@@ -1,0 +1,11 @@
+mp_solver/
+├── CMakeLists.txt
+├── include/
+│   └── mp/
+│       └── solver.hpp
+├── src/
+│   └── solver.cpp
+├── examples/
+│   └── main.cpp
+└── tests/
+    └── tests.cpp
